@@ -1,0 +1,55 @@
+.contenedor{
+    background-color: rgba(160, 102, 9, 0.808);
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: "tit tit tit"
+                         "menu menu menu"
+                         "car1 car2 carr"
+                         "pie pie pie";
+}
+.contenedor2{
+    background-color: red;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: "tit tit tit"
+                         "menu menu menu"
+                         "car1 car2 carr"
+                         "pie pie pie";
+}
+.tit{
+    background-color: aquamarine;
+    grid-area: tit;
+    padding: 10px;
+}
+.menu{
+    background-color: azure;
+    grid-area: menu;
+}
+.car1{
+    background-color: azure;
+    grid-area: car1;
+}
+.car2{
+    background-color: azure;
+    grid-area: car2;
+}
+.carr{
+    background-color: azure;
+    grid-area: carr;
+}
+.pie{
+    background-color: azure;
+    grid-area: pie;
+}
+h1{
+    color: aliceblue;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h5{
+    color: blue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
